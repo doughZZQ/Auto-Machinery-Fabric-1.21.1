@@ -1,0 +1,19 @@
+{
+  "values": [
+    "test0mod:battery_block",
+    "test0mod:color_block_0",
+    "test0mod:data_block_0",
+    "test0mod:opal_block",
+    "test0mod:polished_andesite_vertical_slab",
+    "test0mod:four_sided_furnace",
+    "test0mod:magic_block",
+    "test0mod:pink_garnet_block",
+    "test0mod:pink_garnet_door",
+    "test0mod:pink_garnet_slab",
+    "test0mod:pink_garnet_fence",
+    "test0mod:pink_garnet_fence_gate",
+    "test0mod:pink_garnet_stairs",
+    "test0mod:pink_garnet_wall",
+    "test0mod:pink_garnet_trapdoor"
+  ]
+}

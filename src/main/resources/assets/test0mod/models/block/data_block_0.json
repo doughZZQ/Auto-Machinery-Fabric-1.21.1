@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "test0mod:block/text_block_top",
+    "side": "test0mod:block/data_block_0"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "item.test0mod.custom_item": "Custom item 0",
+  "item.test0mod.custom_item.tooltip": "Fabric, a piece of paper...",
+  "item.test0mod.ender_steel_pickaxe": "Ender steel pickaxe",
+  "item.test0mod.lightning_stick": "Lightning stick",
+  "item.test0mod.chisel": "Chisel",
+  "item.test0mod.cauliflower": "Cauliflower",
+  "item.test0mod.raw_iron_tea_seeds": "Iron Ore Tea Seeds",
+
+  "item.test0mod.guidite_helmet": "Guidite helmet",
+  "item.test0mod.guidite_chestplate": "Guidite chestplate",
+  "item.test0mod.guidite_leggings": "Guidite leggings",
+  "item.test0mod.guidite_boots": "Guidite boots",
+
+  "block.test0mod.condensed_dirt": "Condensed Dirt",
+  "block.test0mod.opal_block": "Opal Block",
+  "block.test0mod.battery_block": "Battery Block",
+  "block.test0mod.polished_andesite_vertical_slab": "Polished Andesite Vertical Slab",
+  "block.test0mod.text_block": "Text Block",
+  "block.test0mod.data_block_0": "Data Container 0",
+  "block.test0mod.package_block": "Package Block",
+  "block.test0mod.color_block_0": "Color Block 0",
+  "block.test0mod.four_sided_furnace": "Four Sided Furnace",
+  "block.test0mod.magic_block": "Magic Block",
+
+  "block.test0mod.auto_break_machine": "Auto Mining Machine",
+  "block.test0mod.item_pipe_block": "Item Transport Pipeline",
+  "block.test0mod.electric_furnace_block": "Electric Furnace",
+
+  "enchantment.test0mod.thundering": "Thundering",
+
+  "itemGroup.test0mod.custom_item_group": "Custom Item Group"
+}

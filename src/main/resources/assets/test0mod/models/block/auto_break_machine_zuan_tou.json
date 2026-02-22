@@ -1,0 +1,83 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"5": "test0mod:block/auto_break_machine/zuan_zhou",
+		"6": "test0mod:block/auto_break_machine/zuan_tou_0",
+		"particle": "test0mod:block/auto_break_machine/auto_compressor_side"
+	},
+	"elements": [
+		{
+			"name": "zuan_zhou",
+			"from": [7, 10, 7],
+			"to": [9, 12, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 12, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 2, 2], "texture": "#5"},
+				"east": {"uv": [0, 2, 2, 4], "texture": "#5"},
+				"south": {"uv": [2, 0, 4, 2], "texture": "#5"},
+				"west": {"uv": [2, 2, 4, 4], "texture": "#5"},
+				"up": {"uv": [2, 6, 0, 4], "texture": "#5"},
+				"down": {"uv": [6, 0, 4, 2], "texture": "#5"}
+			}
+		},
+		{
+			"name": "zuan_tou_0",
+			"from": [5, 9, 5],
+			"to": [11, 10, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 10, 8]},
+			"faces": {
+				"north": {"uv": [6, 0, 12, 1], "texture": "#6"},
+				"east": {"uv": [6, 1, 12, 2], "texture": "#6"},
+				"south": {"uv": [6, 2, 12, 3], "texture": "#6"},
+				"west": {"uv": [6, 3, 12, 4], "texture": "#6"},
+				"up": {"uv": [6, 6, 0, 0], "texture": "#6"},
+				"down": {"uv": [6, 6, 0, 12], "texture": "#6"}
+			}
+		},
+		{
+			"name": "zuan_tou_1",
+			"from": [6, 7, 6],
+			"to": [10, 9, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 9, 8]},
+			"faces": {
+				"north": {"uv": [6, 2, 10, 4], "texture": "#6"},
+				"east": {"uv": [6, 0, 10, 2], "texture": "#6"},
+				"south": {"uv": [8, 1, 12, 3], "texture": "#6"},
+				"west": {"uv": [7, 1, 11, 3], "texture": "#6"},
+				"up": {"uv": [1, 1, 5, 5], "rotation": 270, "texture": "#6"},
+				"down": {"uv": [1, 7, 5, 11], "rotation": 90, "texture": "#6"}
+			}
+		},
+		{
+			"name": "zuan_tou_2",
+			"from": [7, 5, 7],
+			"to": [9, 7, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 7, 8]},
+			"faces": {
+				"north": {"uv": [9, 0, 11, 2], "texture": "#6"},
+				"east": {"uv": [6, 0, 8, 2], "texture": "#6"},
+				"south": {"uv": [10, 2, 12, 4], "texture": "#6"},
+				"west": {"uv": [7, 2, 9, 4], "texture": "#6"},
+				"up": {"uv": [8, 0, 10, 2], "rotation": 270, "texture": "#6"},
+				"down": {"uv": [8, 2, 10, 4], "rotation": 90, "texture": "#6"}
+			}
+		}
+	],
+	"display": {},
+	"groups": [
+		{
+			"name": "root",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [
+				{
+					"name": "zuan_tou",
+					"origin": [8, 8, 8],
+					"color": 0,
+					"children": [0, 1, 2, 3]
+				}
+			]
+		}
+	]
+}

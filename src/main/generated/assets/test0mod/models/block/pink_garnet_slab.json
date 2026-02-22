@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "test0mod:block/pink_garnet_block",
+    "side": "test0mod:block/pink_garnet_block",
+    "top": "test0mod:block/pink_garnet_block"
+  }
+}

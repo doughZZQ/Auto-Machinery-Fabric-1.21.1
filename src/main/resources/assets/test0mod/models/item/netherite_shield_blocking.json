@@ -1,0 +1,6 @@
+{
+  "parent":"fabricshieldlib:item/template_shield_blocking",
+  "textures":{
+    "shield":"test0mod:item/netherite_shield"
+  }
+}

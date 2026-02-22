@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "test0mod:item/ender_steel_pickaxe"
+  }
+}

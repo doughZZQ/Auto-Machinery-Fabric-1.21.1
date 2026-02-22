@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "open=false": { "model": "test0mod:block/package_block" },
+    "open=true": { "model": "test0mod:block/package_block_open" }
+  }
+}

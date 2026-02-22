@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "test0mod:block/tea_seeds/raw_iron_tea_seed_stage3"
+  }
+}

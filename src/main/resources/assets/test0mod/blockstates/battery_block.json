@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "charged=false": { "model": "test0mod:block/battery_block_empty" },
+    "charged=true": { "model": "test0mod:block/battery_block_full" }
+  }
+}

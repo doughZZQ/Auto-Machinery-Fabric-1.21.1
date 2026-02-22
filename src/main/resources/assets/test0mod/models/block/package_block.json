@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "test0mod:block/package_block_bottom",
+    "side": "test0mod:block/package_block_side",
+    "top": "test0mod:block/package_block_top"
+  }
+}

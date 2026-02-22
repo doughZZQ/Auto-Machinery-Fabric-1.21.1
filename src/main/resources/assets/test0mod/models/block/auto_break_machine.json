@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/air",
+  "textures": {
+    "particle": "test0mod:block/auto_break_machine/auto_compressor_side"
+  }
+}

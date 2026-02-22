@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "test0mod:block/battery_block_top",
+    "side": "test0mod:block/battery_block_empty"
+  }
+}

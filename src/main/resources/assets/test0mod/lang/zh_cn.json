@@ -1,0 +1,33 @@
+{
+  "item.test0mod.custom_item": "自定义物品0",
+  "item.test0mod.custom_item.tooltip": "Fabric, 是一张纸。。。",
+  "item.test0mod.ender_steel_pickaxe": "末影钢镐",
+  "item.test0mod.lightning_stick": "闪电法杖",
+  "item.test0mod.chisel": "凿子",
+  "item.test0mod.cauliflower": "花椰菜",
+  "item.test0mod.raw_iron_tea_seeds": "铁矿茶苗",
+
+  "item.test0mod.guidite_helmet": "引导 头盔",
+  "item.test0mod.guidite_chestplate": "引导 胸甲",
+  "item.test0mod.guidite_leggings": "引导 护腿",
+  "item.test0mod.guidite_boots": "引导 靴子",
+
+  "block.test0mod.condensed_dirt": "凝结泥土",
+  "block.test0mod.opal_block": "欧泊方块",
+  "block.test0mod.battery_block": "电池方块",
+  "block.test0mod.polished_andesite_vertical_slab": "抛光安山岩竖半砖",
+  "block.test0mod.text_block": "打印文本方块",
+  "block.test0mod.data_block_0": "数据容器 0",
+  "block.test0mod.package_block": "背包 方块",
+  "block.test0mod.color_block_0": "变色方块 0",
+  "block.test0mod.four_sided_furnace": "四面熔炉",
+  "block.test0mod.magic_block": "魔法方块",
+
+  "block.test0mod.auto_break_machine": "自动采矿机",
+  "block.test0mod.item_pipe_block": "物品运输管道",
+  "block.test0mod.electric_furnace_block": "电炉",
+
+  "enchantment.test0mod.thundering": "打雷",
+
+  "itemGroup.test0mod.custom_item_group": "Test0Mod 物品组"
+}

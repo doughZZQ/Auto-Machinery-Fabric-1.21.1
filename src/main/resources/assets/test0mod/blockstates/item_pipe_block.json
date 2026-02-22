@@ -1,0 +1,12 @@
+{
+  "multipart": [
+    { "apply": { "model": "test0mod:block/item_pipe_block_center" }},
+
+    { "when": { "north": true }, "apply": { "model": "test0mod:block/item_pipe_block_north" }},
+    { "when": { "south": true }, "apply": { "model": "test0mod:block/item_pipe_block_south" }},
+    { "when": { "east":  true }, "apply": { "model": "test0mod:block/item_pipe_block_east"  }},
+    { "when": { "west":  true }, "apply": { "model": "test0mod:block/item_pipe_block_west"  }},
+    { "when": { "up":    true }, "apply": { "model": "test0mod:block/item_pipe_block_up"    }},
+    { "when": { "down":  true }, "apply": { "model": "test0mod:block/item_pipe_block_down"  }}
+  ]
+}
